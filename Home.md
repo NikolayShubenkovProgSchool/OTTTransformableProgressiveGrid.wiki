@@ -10,6 +10,7 @@ this views should have non zero inartistic content size
 `NSArray viewsToAdd = @[view1,view2,view3..];`
 
 4. then call method -resetMenuViews:@[view1, view2, view3]
+
 `[menu resetMenuViews:viewsToAdd];`
 
 5. set progress if needed:
